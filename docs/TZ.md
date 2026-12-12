@@ -816,9 +816,10 @@ Log: `storage/logs/profit-accrual.log`
 
 **Брендинг:** `App\Support\PlatformBrand`, `config/coin.php` → brand, `public/cloudflops/*.png`
 
-**Deploy:**
+**Deploy:** ключи `STAGE_DEPLOY_SSH_KEY` и `PROD_DEPLOY_SSH_KEY` в окружении, не в git. Один раз: `bash setup-deploy-ssh.sh`.
 ```bash
-ssh argussl@arguss.lv "cd ~/coin.arguss.lv && bash deploy-prod.sh"
+ssh coin-stage "cd /home2/argussl/coin.arguss.lv && bash deploy-prod.sh"
+ssh coin-prod "cd /home/cudasney/apps/coin && bash deploy-prod.sh"
 ```
 
 **Demo (после seed):**
